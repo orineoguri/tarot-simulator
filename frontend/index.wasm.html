@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyApp - Web</title>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="wasm_exec.js"></script>
+<script>
+  const go = new Go()
+  WebAssembly.instantiateStreaming(fetch('app.wasm'), go.importObject)
+          .then(result => {
+            go.run(result.instance)
+            window.__wasmReady()
+          })
+</script>
+<script type="module" src="/src/main.wasm.tsx"></script>
+</body>
+</html>
