@@ -1,7 +1,18 @@
-build/bin
-node_modules
-frontend/dist
-web-dist
+# Build 결과물
+web-dist/
+build/bin/
+frontend/dist/
 
-# ide
+# IDE
 .idea
+
+# Wails 자동 생성 바인딩 (wails dev/build 시 재생성)
+frontend/wailsjs/
+
+# npm
+frontend/node_modules/
+frontend/package.json.md5
+
+# macOS
+.DS_Store
+**/.DS_Store
