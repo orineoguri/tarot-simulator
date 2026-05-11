@@ -1,4 +1,4 @@
-module tarot-simulator
+module github.com/orineoguri/tarot-simulator
 
 go 1.23.0
 
